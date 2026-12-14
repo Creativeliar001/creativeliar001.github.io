@@ -102,6 +102,9 @@ p { margin: 0; }
 .hero:not(.home-hero) h1 { max-width: 16ch; }
 
 .home-hero { background: var(--paper); }
+/* Home headline is a one-line positioning statement, so it runs smaller than a name would. */
+.home-hero h1.statement { font-size: clamp(2.1rem, 1.5rem + 2.1vw, 3.5rem); line-height: 1.12; margin-top: 0; }
+.primary-tag { justify-self: start; font-size: var(--t-xs); font-weight: 600; padding: 6px 14px; border-radius: 999px; background: var(--forest); color: var(--white); }
 .home-hero .hero-tags li { background: var(--cream); }
 .home-hero .wrap { display: grid; gap: 48px; align-items: center; grid-template-columns: 1fr; padding-block: clamp(48px, 8vw, 104px); }
 @media (min-width: 900px) { .home-hero .wrap { grid-template-columns: 7fr 5fr; } }
@@ -326,6 +329,11 @@ section { padding-block: clamp(72px, 10vw, 128px); scroll-margin-top: 70px; }
 .cs-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin: 32px 0 0; padding-top: 24px; border-top: 1px solid #d9d5ca; max-width: 36rem; }
 .cs-meta dt { font-size: var(--t-xs); color: var(--soft); font-weight: 500; }
 .cs-meta dd { margin: 4px 0 0; font-size: var(--t-sm); font-weight: 500; color: var(--ink); }
+.cs-meta .full { grid-column: 1 / -1; }
+.decision { display: grid; gap: 10px; padding-top: 22px; border-top: 1px solid var(--line); }
+.decision:first-child { border-top: 0; padding-top: 0; }
+.decision h3 { font-size: 1.5rem; }
+.decision .rejected { font-size: var(--t-sm); }
 .cs-shot { margin: 0; min-width: 0; }
 .cs-shot .frame { border-radius: 14px; overflow: hidden; background: var(--white); box-shadow: 0 1px 2px rgba(34, 31, 31, 0.06), 0 24px 48px -24px rgba(34, 31, 31, 0.28); }
 .cs-shot .bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #f1efea; border-bottom: 1px solid var(--line); }
