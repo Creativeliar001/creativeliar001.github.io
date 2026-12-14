@@ -11,7 +11,7 @@
   gtag('config', 'G-13LXE11B9W');
 </script>
 <title>Jobsmyth Case Study | Richard Abiona</title>
-<meta name="description" content="How Richard Abiona founded and built Jobsmyth, an AI job search platform: 3 AI agents, 10+ releases in 4 weeks, truth safeguards, and an 8-user pilot at NC A&T.">
+<meta name="description" content="How Richard Abiona founded and built Jobsmyth, a rules-first job search pipeline: 90,000+ open jobs from 900+ employers, 90+ production releases in 30 days, and an independent fact check on every AI rewrite.">
 <meta name="author" content="Richard Abiona">
 <link rel="canonical" href="https://richardabiona.com/jobsmyth">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#f9f8f7">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Jobsmyth Case Study | Richard Abiona">
-<meta property="og:description" content="Founding and building an AI job search platform: 3 AI agents, 10+ releases in 4 weeks, and truth safeguards.">
+<meta property="og:description" content="A rules-first job search pipeline with AI only where judgment adds value: 90,000+ open jobs from 900+ employers and 90+ production releases in 30 days.">
 <meta property="og:url" content="https://richardabiona.com/jobsmyth">
 <meta property="og:image" content="https://richardabiona.com/media/product/jobsmyth-home.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,10 +52,11 @@
       <h1>Jobsmyth</h1>
       <p class="lede">An AI job search platform that finds roles a person can legally take, confirms each one is still open, and prepares application documents from their real experience only. I founded it and own it end to end.</p>
       <dl class="cs-meta">
-        <div><dt>Role</dt><dd>Founder &amp; Product Lead, sole product owner</dd></div>
-        <div><dt>Timeline</dt><dd>Oct 2026 – Present</dd></div>
-        <div><dt>Status</dt><dd>Live, private pilot with 8 NC A&amp;T job seekers</dd></div>
-        <div><dt>Focus</dt><dd>AI agents, LLM guardrails, rapid releases</dd></div>
+        <div><dt>Role</dt><dd>Founder and product lead, sole PM and builder</dd></div>
+        <div><dt>Timeline</dt><dd>Nov 2026 to present</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
+        <div><dt>Status</dt><dd>9-user pilot completed; early access in preparation</dd></div>
+        <div class="full"><dt>Outcome</dt><dd>90,000+ open jobs from 900+ employers, every one filtered for eligibility, and no AI-written fact that isn't in the user's own resume.</dd></div>
       </dl>
       <div class="hero-cta">
         <a class="btn" href="https://www.jobsmyth.com/" target="_blank" rel="noopener" data-track="Jobsmyth site">Visit jobsmyth.com</a>
@@ -96,48 +97,75 @@
       </div>
 
       <div class="cs-section">
-        <header><span class="spec">03</span><h2>What I built</h2></header>
+        <header><span class="spec">03</span><h2>How it works</h2></header>
         <div class="prose">
-          <p class="lead">Three AI agents, each with one job.</p>
+          <p class="lead">A rules-first pipeline with AI only where judgment adds value: scoring fit, writing documents, and checking them.</p>
           <ol class="steps">
-            <li><div><b>Job finder.</b> Searches employer career sites daily for confirmed-open roles, then filters every job by work authorization, visa sponsorship, and remote eligibility before it reaches the user.</div></li>
-            <li><div><b>Fit scorer.</b> Scores fit from any posting link, so users can check a role they found themselves, not only the ones Jobsmyth suggests.</div></li>
-            <li><div><b>Company researcher.</b> Researches employers and cites its sources, so users can verify what they read before an interview.</div></li>
+            <li><div><b>Jobs come from employers.</b> Postings come straight from employers' own hiring systems, across 8 platforms. Postings are re-confirmed on the employer's own system every night, and postings that can't be confirmed are held back from users.</div></li>
+            <li><div><b>Rules decide eligibility.</b> Eligibility rules filter by location, work authorization and visa needs.</div></li>
+            <li><div><b>AI handles judgment.</b> AI is used only to score fit, write the tailored resume and letter, and check them.</div></li>
           </ol>
-          <p>Around the agents, Jobsmyth grew into a full application workflow: tailored resumes and cover letters, application tracking, outreach, and interview prep.</p>
         </div>
       </div>
 
       <div class="cs-section">
-        <header><span class="spec">04</span><h2>Building trust into the product</h2></header>
+        <header><span class="spec">04</span><h2>Key decisions</h2></header>
         <div class="prose">
-          <p>For a job seeker, one invented number on a resume can cost an offer. I treated truthfulness as a product requirement, not a prompt instruction, and designed three safeguards:</p>
-          <ul>
-            <li><b>Real facts only.</b> Generated documents draw only on the user's own resume and notes.</li>
-            <li><b>Unsupported numbers are flagged.</b> If a figure isn't in the source material, the user sees it called out instead of quietly included.</li>
-            <li><b>Hidden instructions are ignored.</b> Job postings can contain hidden text aimed at AI tools. Jobsmyth ignores instructions embedded in postings, a defense against prompt injection.</li>
-          </ul>
+          <div class="decision">
+            <h3>Removed auto-apply</h3>
+            <p class="rejected"><b>Option I rejected:</b> applying for users automatically.</p>
+            <p>After reviewing 4 competitors, I cut it. Auto-apply optimizes volume; Jobsmyth's promise is accuracy. Users review and apply themselves.</p>
+          </div>
+          <div class="decision">
+            <h3>Truth as a system, not a prompt</h3>
+            <p class="rejected"><b>Option I rejected:</b> relying on instructions to the AI alone.</p>
+            <p>Testing my own documents, I found lines I didn't recognize; they came from an imported old resume I had approved too quickly. I added an independent fact check: every reworded line is checked against its source, and a rewrite that adds a number, duty, tool or result is replaced with the original wording. A role is either kept whole or left out, never trimmed into something new.</p>
+          </div>
+          <div class="decision">
+            <h3>Rules where correctness matters</h3>
+            <p class="rejected"><b>Option I rejected:</b> letting AI guess eligibility and whether a posting is still open.</p>
+            <p>Eligibility and "is this posting still open" are rules, not AI guesses, because a wrong answer there costs the user an application.</p>
+          </div>
         </div>
       </div>
 
       <div class="cs-section">
-        <header><span class="spec">05</span><h2>Feedback and continuous improvement</h2></header>
-        <div class="prose">
-          <p class="lead">I launched as a small private pilot with 8 NC A&amp;T job seekers, so I could learn from real searches before opening it to more people.</p>
-          <p>Users can report a posting that turns out to be expired. Those reports feed a self-improving search loop: a source that collects 3 expired-posting reports within 60 days is dropped automatically. The product gets more accurate the more people use it, without manual cleanup.</p>
-          <blockquote class="pullquote">10+ releases in 4 weeks, as sole product owner.</blockquote>
-          <p>Short release cycles let me move Jobsmyth from job matching into the rest of the application workflow, one tested step at a time.</p>
-        </div>
-      </div>
-
-      <div class="cs-section">
-        <header><span class="spec">06</span><h2>Results so far</h2></header>
+        <header><span class="spec">05</span><h2>Results</h2></header>
         <div class="prose">
           <div class="results">
-            <div><b>45,000+</b><span>open jobs found</span></div>
-            <div><b>100+</b><span>job packets created</span></div>
-            <div><b>10+</b><span>releases shipped in 4 weeks</span></div>
-            <div><b>8</b><span>pilot users at NC A&amp;T</span></div>
+            <div><b>90,000+</b><span>open jobs</span></div>
+            <div><b>900+</b><span>employers read nightly</span></div>
+            <div><b>90+</b><span>releases in 30 days</span></div>
+            <div><b>Under $0.10</b><span>AI cost per tailored resume and letter</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-section">
+        <header><span class="spec">06</span><h2>What went wrong and what I changed</h2></header>
+        <div class="prose">
+          <div class="decision">
+            <h3>Diagnosing with data</h3>
+            <p>A pilot user searching ServiceNow roles got no new matches for three days. I built a matching funnel that shows where each job drops out. It showed most fitting jobs were being removed as on-site because their location was a city, even when the posting said "this role is remote". Reading work arrangements from the posting's own words reclassified 3,350 US jobs for every user, and that user went from 0 to 21 strong matches the same night.</p>
+          </div>
+          <div class="decision">
+            <h3>Evaluations caught what users couldn't</h3>
+            <p>I built evaluations with 5 synthetic job seekers (supply chain, manufacturing, communications, product and data roles) to measure match relevance and document truth before opening to more people. Labeling them, I found that postings from one large hiring platform were often already closed. I traced it to how listings were being confirmed, rebuilt it, and now postings that can't be confirmed in 3 days are held back from users. When that platform started refusing our traffic, I stopped and reduced our request volume instead of working around it.</p>
+          </div>
+          <div class="decision">
+            <h3>What the pilot taught me</h3>
+            <p>The 9-user pilot produced 384 matches in week one, but only 29 applications, 1 recruiter screen and 0 survey answers. The surveys had a bug I fixed (people were signed out before the link opened), but the bigger lesson was that I was measuring activity, not value.</p>
+            <p>For early access I set go/no-go criteria for charging: at least 40% of users "very disappointed" if Jobsmyth went away, 70% of matches rated relevant, zero confirmed fabrications, and at least 15 survey answers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-section">
+        <header><span class="spec">07</span><h2>What's next</h2></header>
+        <div class="prose">
+          <div class="decision">
+            <h3>Current bet</h3>
+            <p>Recruiters increasingly distrust AI-polished applications and lean on referrals. So Jobsmyth now helps people find a way in at each employer: people they already know there, alumni and the likely hiring team, with messages written for after they apply, never instead of applying.</p>
           </div>
         </div>
       </div>
@@ -154,7 +182,7 @@
         <a href="aggielabpass" data-track="Case study link: AggieLabPass">
           <span class="spec">Lab operations · NC A&amp;T</span>
           <h3>AggieLabPass</h3>
-          <p>A production app that brings 5S and Lean to an engineering lab.</p>
+          <p>A lab-operations app that brings 5S and Lean to an engineering lab.</p>
           <span class="go">Read the case study</span>
         </a>
         <a href="outreach-desk" data-track="Case study link: Aeon Outreach Desk">

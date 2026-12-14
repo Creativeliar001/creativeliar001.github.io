@@ -11,7 +11,7 @@
   gtag('config', 'G-13LXE11B9W');
 </script>
 <title>AggieLabPass Case Study | Richard Abiona</title>
-<meta name="description" content="How Richard Abiona turned a lab director interview into AggieLabPass, a production lab-operations app for NC A&T's Applied Engineering Technology labs.">
+<meta name="description" content="How Richard Abiona turned an interview with the CNC lab's faculty lead into AggieLabPass, a lab-operations app for NC A&T's Applied Engineering Technology labs.">
 <meta name="author" content="Richard Abiona">
 <link rel="canonical" href="https://richardabiona.com/aggielabpass">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#f9f8f7">
 <meta property="og:type" content="article">
 <meta property="og:title" content="AggieLabPass Case Study | Richard Abiona">
-<meta property="og:description" content="From a lab director interview to a production app: QR tool checkout, live stock, broken-tool tracking, and training-gated machine booking.">
+<meta property="og:description" content="From an interview with the CNC lab's faculty lead to a working app: QR tool checkout, live stock, broken-tool tracking, and training-gated machine booking.">
 <meta property="og:url" content="https://richardabiona.com/aggielabpass">
 <meta property="og:image" content="https://richardabiona.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -50,11 +50,11 @@
     <div class="copy">
       <a class="crumb" href="product#builds">Product case studies</a>
       <h1>AggieLabPass</h1>
-      <p class="lede">A production lab-operations app for NC A&amp;T's Applied Engineering Technology labs. It started with one interview with the lab director, and I took it from discovery to a deployed product.</p>
+      <p class="lede">A lab-operations app for NC A&amp;T's Applied Engineering Technology labs. It started with one interview with the CNC lab's faculty lead, and I took it from discovery to a working app.</p>
       <dl class="cs-meta">
-        <div><dt>Role</dt><dd>Founder &amp; Product Lead: discovery, design, build, launch</dd></div>
+        <div><dt>Role</dt><dd>Founder &amp; Product Lead: discovery, design, build</dd></div>
         <div><dt>Timeline</dt><dd>Oct 2026 – Present</dd></div>
-        <div><dt>Status</dt><dd>Live in production</dd></div>
+        <div><dt>Team</dt><dd>Solo</dd></div>
         <div><dt>Built with</dt><dd>Next.js, TypeScript, Supabase (PostgreSQL), Vercel</dd></div>
       </dl>
       <div class="hero-cta">
@@ -74,12 +74,20 @@
   <section>
     <div class="wrap">
       <div class="cs-section">
-        <header><span class="spec">01</span><h2>Discovery</h2></header>
+        <header><span class="spec">01</span><h2>The problem</h2></header>
         <div class="prose">
-          <p class="lead">Before designing anything, I interviewed the director of the Applied Engineering Technology labs to understand how the labs actually run day to day.</p>
-          <p>The labs serve classes, research, and student groups, with shared tools, consumables, and CNC, automotive, and fabrication equipment. The interview surfaced four recurring problems. None of them was a technology problem on its own. Each one came from the lab having no shared, up-to-date record of what was happening.</p>
+          <p class="lead">The labs serve classes, research, and student groups, with shared tools, consumables, and CNC, automotive, and fabrication equipment.</p>
+          <p>With no shared, up-to-date record of who had what, what was running low, or what was broken, small problems only came to light when they got in the way of teaching.</p>
+        </div>
+      </div>
+
+      <div class="cs-section">
+        <header><span class="spec">02</span><h2>What I learned before building</h2></header>
+        <div class="prose">
+          <p class="lead">Before designing anything, I interviewed the CNC lab's faculty lead to understand how the lab actually runs day to day.</p>
+          <p>The interview surfaced four recurring problems. None of them was a technology problem on its own. Each one came from the lab having no shared record of what was happening.</p>
           <div class="fit-table">
-            <div class="head"><span>What the lab director described</span><span>What it cost the lab</span></div>
+            <div class="head"><span>What the faculty lead described</span><span>What it cost the lab</span></div>
             <div><b>Untracked tools</b><span>Tools left the tool room with no record of who had them.</span></div>
             <div><b>Surprise stockouts</b><span>Consumables ran out before anyone knew to reorder.</span></div>
             <div><b>Unreported breakages</b><span>Broken tools went unreported until the shelf was empty.</span></div>
@@ -89,7 +97,7 @@
       </div>
 
       <div class="cs-section">
-        <header><span class="spec">02</span><h2>From problems to features</h2></header>
+        <header><span class="spec">03</span><h2>Key decisions</h2></header>
         <div class="prose">
           <p>Every feature traces back to one of the four problems. I used a Lean lens throughout: make the right action the easy one, and make problems visible as soon as they happen.</p>
           <div class="fit-table">
@@ -99,12 +107,6 @@
             <div><b>Unreported breakages</b><span>Broken-tool tracking, so damage is logged when it happens instead of discovered later.</span></div>
             <div><b>Noise clashing with classes</b><span>Machine booking with noise-conflict warnings.</span></div>
           </div>
-        </div>
-      </div>
-
-      <div class="cs-section">
-        <header><span class="spec">03</span><h2>Designing for the people who use it</h2></header>
-        <div class="prose">
           <p>A lab tool only works if students can use it in the middle of lab work, in seconds. That shaped the design:</p>
           <ul>
             <li><b>QR codes everywhere.</b> Students scan to check out a tool or check in to a session. Auto-generated QR label sheets make it easy for staff to tag new tools and shelves.</li>
@@ -113,16 +115,6 @@
             <li><b>Role-based access for 4 user roles,</b> so each person sees what they need and nothing they shouldn't.</li>
             <li><b>Sign-in with an NC A&amp;T email code.</b> No passwords to create or forget.</li>
           </ul>
-        </div>
-      </div>
-
-      <div class="cs-section">
-        <header><span class="spec">04</span><h2>Built to improve the lab over time</h2></header>
-        <div class="prose">
-          <p class="lead">The app does more than replace a clipboard. It gives the lab data it never had.</p>
-          <p>Overdue checkouts, breakage records, stock levels, and booking conflicts are now captured as they happen. That gives the Lab Manager and faculty a factual basis for reordering, maintenance, and scheduling decisions, the same Plan-Do-Check-Act loop I apply as a Lean Six Sigma Green Belt.</p>
-          <blockquote class="pullquote">Discovery to production, as the only person on the product.</blockquote>
-          <p>I owned every stage: the interview, the problem definition, the feature set, the build, and the deployment.</p>
         </div>
       </div>
     </div>
@@ -138,7 +130,7 @@
         <a href="jobsmyth" data-track="Case study link: Jobsmyth">
           <span class="spec">AI job search · Founder</span>
           <h3>Jobsmyth</h3>
-          <p>3 AI agents and 10+ releases in 4 weeks, with truth safeguards built in.</p>
+          <p>A rules-first job search pipeline with AI only where judgment adds value, and 90+ production releases in 30 days.</p>
           <span class="go">Read the case study</span>
         </a>
         <a href="outreach-desk" data-track="Case study link: Aeon Outreach Desk">
