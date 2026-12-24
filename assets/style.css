@@ -393,3 +393,12 @@ section { padding-block: clamp(72px, 10vw, 128px); scroll-margin-top: 70px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .pre { opacity: 1; transform: none; }
 }
+
+/* Keep long role names and contact links within narrow screens. */
+h1, h2, h3, .contact-rows a, .btn { overflow-wrap: anywhere; }
+.hero-cta .btn { white-space: normal; text-align: center; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+@media (max-width: 540px) {
+  .case-metrics, .cs-meta { grid-template-columns: 1fr; }
+  .case, .build, .intro { overflow-wrap: anywhere; }
+}
